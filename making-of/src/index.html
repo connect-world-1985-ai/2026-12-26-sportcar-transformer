@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-tone="light">
+<head>
+<!--
+Third-party parts of this page
+
+three.js
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Fonts
+Big Shoulders Display: Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders)
+Instrument Sans: Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)
+Covered By Your Grace: Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com)
+
+These fonts are licensed under the SIL Open Font License, Version 1.1.
+Full text: https://openfontlicense.org
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Redline: the making of</title>
+<meta name="description" content="How a sports car became a giant robot, step by step, in ten interactive chapters.">
+<style>/*CSS*/</style>
+</head>
+<body>
+<canvas id="gl" aria-label="Live 3D view of the car robot"></canvas>
+<svg id="lines" aria-hidden="true"></svg><div id="notes"></div><div id="handles"></div><div id="split" hidden><i></i><b>Clay</b><b>Paint</b></div>
+<header><button id="home" type="button"><span>Redline</span> the making of</button><div class="tools"><button id="bHide" type="button" aria-pressed="false">Hide text</button><button id="bFull" type="button">Full screen</button></div></header>
+<main id="panel" aria-live="polite"></main>
+<section id="dock" hidden></section>
+<nav id="scale" aria-label="Chapters"><button id="prev" type="button" aria-label="Previous chapter">‹</button><ol></ol><button id="next" type="button" aria-label="Next chapter">›</button><div id="tacho" aria-hidden="true"><i></i><s></s></div></nav>
+<dialog id="viewer" aria-label="Real film frame, step by step"><div class="vhead"><h2>One film frame, five steps</h2><button class="x" type="button">Close</button></div><div class="cmp"><img class="a" alt=""><img class="b" alt=""><span class="la"></span><span class="lb"></span><i></i><input type="range" min="0" max="100" value="50" step=".1" aria-label="Move the dividing line"></div><div class="vfoot"><div class="tabs steps"></div><div class="tabs shots"></div></div><p class="note"></p></dialog>
+<dialog id="cinema" aria-label="The finished film"><video controls playsinline preload="metadata"></video><button class="x" type="button">Close</button></dialog>
+<div id="load"><div><h1>Redline</h1><p>How a sports car became a giant.</p><div class="bar"><i></i></div><p class="msg">Unpacking the film data</p></div></div>
+<!--ASSETS-->
+<script type="module">/*JS*/</script>
+</body>
+</html>
