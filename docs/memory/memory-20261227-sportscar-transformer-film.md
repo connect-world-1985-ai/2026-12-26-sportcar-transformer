@@ -1,7 +1,7 @@
 # Memory: Sports car to giant robot, one-shot film
 
 **Generated**: 2026-12-27
-**Last updated**: 2026-12-27 18:28
+**Last updated**: 2027-01-02 00:05
 **Project**: /workspace/2026-12-26-sportcar-transformer
 **Focus**: 15-20 s single-take CG film, built by script in Blender, rendered on LAPTOP002
 
@@ -40,6 +40,9 @@
 12. **Interactive making-of page "Redline" (user's request, 2026-12-27)**: one Three.js HTML file, ten chapters, big screen and phone, mixed audience with a Details button, credit "Directed by Raymond" and "Made with Blender and AI". Chapters 1 to 3 are recreated and must stay labeled as recreated.
 13. **Rejected by the user: changing the LAPTOP002 skill** because of the C drive slip ("That is my call").
 14. **Making-of page published on GitHub (user's yes, 2026-12-27)**: page, its sources and assets, this file and both reports go to the public repository. `src/__pycache__/` is left out.
+15. **Making-of page added to the same Gofile folder (user's request, 2026-12-27)**: for the user's own review and for showing others. Only final results go there; page sources and reports are on GitHub.
+16. **Movie published on the user's blog (user's request, 2027-01-01)**: the 1080p copy, unchanged, with the poster.
+17. **Making-of page published on the blog (user's yes, 2027-01-01)**: a web version made by `making-of/tools/web.py`, with the film as its own file because the blog allows 25 MiB per file. The offline page is unchanged. To update: run the tool, then the blog skill's `update --slug redline-making-of --embed FOLDER`, then `publish`.
 
 ## Confirmed Assumptions
 - Render on LAPTOP002 in `E:/Work/2026-12-26-sportcar-transformer`; masters stay in this folder.
@@ -55,6 +58,8 @@
 - Measuring page speed with the frame limit off gives false low numbers at 4K; force each frame to finish (readPixels) before timing.
 - LAPTOP002 gets hot: 89 °C peak in short Cycles jobs, about 70 to 77 °C idle. One long render needs a temperature check inside it, not only between pictures.
 
+- Inside a blog post the page sizes its own frame (phones, blog's Fullscreen button) and lets the wheel and finger scroll the blog. Software-drawn 3D in headless Chrome lags by about 10 s, so poll for results there instead of waiting a fixed time.
+
 ## Current State
 - **Making-of page**: finished, tested in Chrome, committed and pushed to `main`; not tested on a real phone, in other browsers, or by ear
 - **Working**: film delivered 2026-12-27, all checks passed
@@ -67,8 +72,10 @@
 2. [ ] Only on request: changes, 4K, vertical version, real sound effects
 
 ## References
+- https://blog.raymond-shen.fyi/posts/sports-car-becomes-giant-robot/ -- the movie on the blog
+- https://blog.raymond-shen.fyi/posts/redline-making-of/ -- the making-of page on the blog
 - https://github.com/connect-world-1985-ai/2026-12-26-sportcar-transformer -- public repository, branch `main`
-- https://gofile.io/d/sKYaNYwt -- Gofile download folder (6 files, checksums verified)
+- https://gofile.io/d/sKYaNYwt -- Gofile download folder (7 files incl. the making-of page, checksums verified)
 - `renders/sportscar_transformer_1440p.mp4` -- the film; `renders/sportscar_transformer.blend` -- the scene
 - `src/` -- all scripts
 - `making-of/redline-making-of.html` -- the interactive page (29.6 MB); `making-of/README.md` -- keys and rebuild steps

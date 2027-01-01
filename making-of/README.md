@@ -16,4 +16,6 @@ Keys for presenting: right and left arrow (or a clicker) change the chapter, spa
 
 Rebuild after a change: `python3 tools/build.py <three.js package folder> <stage pictures> <test pictures>`
 
+Web version for a blog post, with the film as a separate file: `python3 tools/web.py <output folder>`
+
 three.js is used under the MIT License. The fonts Big Shoulders Display, Instrument Sans and Covered By Your Grace use the SIL Open Font License. The full texts are in `licenses/`.
